@@ -489,3 +489,31 @@ input[readonly] {
     width: 100%;
   }
 }
+
+/* Desktop layout: permanently expanded right menu */
+@media (min-width: 900px) {
+
+    body {
+        width: 480px;
+        max-width: 480px;
+
+        /* Centre content in the space left of the menu */
+        margin-left: calc((100vw - 320px - 480px) / 2);
+        margin-right: 0;
+    }
+
+    .side-menu,
+    .side-menu.open {
+        transform: translateX(0);
+    }
+
+    /* No overlay needed on desktop */
+    .menu-overlay {
+        display: none;
+    }
+
+    /* No hamburger button needed */
+    .menu-button {
+        display: none;
+    }
+}
